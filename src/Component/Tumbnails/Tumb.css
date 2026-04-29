@@ -1,0 +1,24 @@
+.tumb{
+      background:linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(../../assets/bg-img1.png) ;
+      background-size: cover;
+      background-position: center;
+      backdrop-filter: blur(10px);
+      min-height: 100vh;
+      padding: 5% 10%;
+}
+.thumb-img img{
+    width: 250px;
+}
+.text h2{
+color:#fff;
+font-size: 40px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.thumb-img{
+    margin-top: 20px;
+    width: 50%;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}

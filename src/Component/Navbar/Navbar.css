@@ -1,0 +1,59 @@
+.navbar{
+    padding: 20px 0;
+    position: fixed;
+    top:0;
+    z-index: 100;
+    background-color: transparent;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:#fff;
+    transition: 0.7s ease;
+}
+.navbar .logo{
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bold;
+    margin-left: 50px;
+}
+.achor{
+    display: flex;
+    align-items: center;
+}
+.achor .btn{
+    padding: 10px 20px;
+    background-color: #b400ff;
+    border: none;
+border-radius: 20px;
+    color: #fff;
+    font-size: 20PX;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+    text-align: center;
+    margin-right: 50px;
+     
+}
+.achor .btn:hover{
+    background-color: #2c2c2c;
+    color: #fff;
+    transition: 0.3s ease;
+}
+.achor ul{
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    margin-right: 50px;
+}
+.achor ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 22px;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    cursor: pointer;
+}
+.dark-nav{
+        background-color: #b400ff;
+        color: #fff;
+        
+}

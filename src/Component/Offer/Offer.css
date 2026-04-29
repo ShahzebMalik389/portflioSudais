@@ -1,0 +1,59 @@
+.service h2{
+font-size: 50px;
+color:#b400ff;
+margin-bottom: 10px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.offer{
+      background:linear-gradient(rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.1)), url(../../assets/offer-bg.png) ;
+      background-size: cover;
+  
+backdrop-filter: blur(10px);
+padding: 5% 10%;
+}
+.offer-img{
+    width: 100%;
+}
+.service p{
+    font-family:'poppins';
+    color:#fff;
+    font-size: 25px;
+    margin-bottom: 40px;
+}
+.left-img{
+    display: flex;
+    align-items: center;
+    gap:10px;
+
+    
+}
+.left-img img{
+    width: 250px;
+    border-radius: 10px;
+}
+
+
+.pizza{
+    background-color: #fff;
+    width: 250px;
+}
+.right-img{
+    width: 50%;
+    display: flex;
+   gap: 10px;
+    flex-wrap: nowrap;
+    align-items: self-start;
+    justify-content: center;
+}
+.right-img img{
+    margin-top: 10px;
+}
+.small1{
+    width: 20%;
+}
+.small2{
+    width: 30%;
+}
+.small3{
+width: 40%;
+}
