@@ -1,7 +1,7 @@
 .about{
     
  box-sizing: border-box;
-  background:url(../src/assets/About-img.jpg) no-repeat center center ;
+ background: url(../../assets/About-img.jpg);
   background-size: cover;
 backdrop-filter: blur(10px);
 padding: 5% 10%;
