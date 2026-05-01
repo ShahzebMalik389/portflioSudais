@@ -1,24 +1,23 @@
 {
   "name": "portflio",
- "homepage": "https://github.com/ShahzebMalik389/sudaisPortflio.git",
+  "homepage": "https://github.com/ShahzebMalik389/ReactProject.git",
   "private": true,
   "version": "0.0.0",
   "repository": {
-    "type": "git",
-    "url": "https://github.com/ShahzebMalik389/sudaisPortflio.git"
+    "type": "git"
   },
   "author": "",
   "license": "MIT",
   "type": "module",
   "scripts": {
+    "predeploy": "npm run build",
+    "Deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview",
-    "predeploy": "npm run build"
+    "preview": "vite preview"
   },
   "dependencies": {
-    "gh-pages": "^6.3.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "react-router-dom": "^7.14.2",
@@ -32,6 +31,7 @@
     "eslint": "^10.2.1",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.2",
+    "gh-pages": "^6.3.0",
     "globals": "^17.5.0",
     "vite": "^8.0.10"
   },
