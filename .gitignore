@@ -13,3 +13,5 @@ pnpm-debug.log*
 coverage/
 *.tgz
 *.log
+.vercel
+.env*.local

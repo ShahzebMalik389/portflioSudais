@@ -1,11 +1,11 @@
 {
   "name": "portflio",
- 
+ "homepage": "https://github.com/ShahzebMalik389/sudaisPortflio.git",
   "private": true,
   "version": "0.0.0",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-username/your-repo.git"
+    "url": "https://github.com/ShahzebMalik389/sudaisPortflio.git"
   },
   "author": "",
   "license": "MIT",
