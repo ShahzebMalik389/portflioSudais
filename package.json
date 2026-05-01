@@ -1,6 +1,6 @@
 {
   "name": "portflio",
-  "homepage": "https://github.com/ShahzebMalik389/ReactProject.git",
+  "homepage": "https://github.com/ShahzebMalik389/portflioSudais.git",
   "private": true,
   "version": "0.0.0",
   "repository": {
@@ -11,7 +11,7 @@
   "type": "module",
   "scripts": {
     "predeploy": "npm run build",
-    "Deploy": "gh-pages -d dist",
+    "deploy": "gh-pages -d dist",
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
